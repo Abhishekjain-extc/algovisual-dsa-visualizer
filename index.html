@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlgoVisual | Interactive DSA Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AlgoVisual</h1>
+    <div class="controls">
+      <select id="algo-select">
+        <option value="bubble">Bubble Sort</option>
+        <option value="merge">Merge Sort</option>
+        <option value="quick">Quick Sort</option>
+      </select>
+
+      <label>Size: <input type="range" id="size-slider" min="10" max="60" value="30" /></label>
+      <label>Speed: <input type="range" id="speed-slider" min="1" max="100" value="70" /></label>
+
+      <button id="generate-btn">New Array</button>
+      <button id="sort-btn" class="primary">Visualize!</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="array-container"></div>
+
+    <section class="info-panel">
+      <h2 id="algo-title">Bubble Sort</h2>
+      <p id="algo-desc">Repeatedly compares adjacent elements and swaps them if they are in the wrong order.</p>
+      <div class="metrics">
+        <span><strong>Time (Avg/Worst):</strong> <code id="algo-time">O(n²)</code></span>
+        <span><strong>Space:</strong> <code id="algo-space">O(1)</code></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

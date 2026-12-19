@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: #1e293b;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #334155;
+}
+
+header h1 {
+  font-size: 1.4rem;
+  color: #38bdf8;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+select, button {
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #f1f5f9;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #38bdf8;
+  color: #0f172a;
+  font-weight: 600;
+  border: none;
+}
+
+button:disabled, select:disabled, input:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+main {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+#array-container {
+  height: 360px;
+  background: #1e293b;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  align-items: flex-end; /* Makes bars grow from the bottom */
+  justify-content: center;
+  gap: 3px;
+}
+
+.bar {
+  flex: 1;
+  background: #6366f1; /* Default: Indigo */
+  border-radius: 3px 3px 0 0;
+  transition: height 0.08s ease;
+}
+
+.bar.comparing { background: #facc15; } /* Amber */
+.bar.swapping  { background: #f43f5e; } /* Coral Red */
+.bar.sorted    { background: #10b981; } /* Emerald Green */
+
+.info-panel {
+  background: #1e293b;
+  padding: 1.25rem;
+  border-radius: 10px;
+  border: 1px solid #334155;
+}
+
+.info-panel h2 {
+  color: #38bdf8;
+  margin-bottom: 0.4rem;
+}
+
+.metrics {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  color: #cbd5e1;
+}
+
+@media (max-width: 640px) {
+  header, main { padding: 1rem; }
+  #array-container { height: 260px; }
+}
